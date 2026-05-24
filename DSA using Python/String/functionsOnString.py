@@ -1,0 +1,31 @@
+'''Content
+1. isalnum()
+2. isalpha()
+3. isdigit()
+4. islower()
+5. isupper()
+6. istitle()
+7. isspace()
+8. startswith("..")
+9. endswith("..")
+10. find("..")
+11. index("..")
+12. count("..")
+
+Note: This functions can be call using .(dot) operator
+'''
+# #Some useful functions
+# print('prashantjha777'.isalnum())
+# print('prashantjha'.isalpha())
+# print('7779f'.isdigit())
+# print('sdsdsdsd'.islower())
+# print(''.islower())
+# print('PRASHANTj'.isupper())
+# print('My Name Is Prashant'.istitle())
+# print(''.istitle())
+# print(''.isspace())
+# print('Hello'.startswith("He"))
+# print('Hello'.endswith("lo"))
+# print("Prashant".find("z"))
+# print("Prashant".index("r"))
+# print("prashant jha".count("m"))
